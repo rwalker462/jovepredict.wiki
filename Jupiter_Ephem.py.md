@@ -1,0 +1,1 @@
+Jupiter_Ephem.py is a small software package based upon pyephem to calculate the rise, transit, and set times for the planet Jupiter.
